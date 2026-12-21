@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-21T00:00:00Z",
+  "location": {
+    "name": "京王新宿駅周辺",
+    "latitude": 35.6896,
+    "longitude": 139.7006
+  },
+  "weather": {
+    "observed_at": null,
+    "temperature": null,
+    "precipitation": null,
+    "code": null,
+    "wind_speed": null,
+    "rain_probability": null,
+    "min_temperature": null,
+    "sunset": null
+  },
+  "alerts": [],
+  "judgement": {
+    "level": "normal",
+    "label": "確認中"
+  },
+  "official_warnings": {
+    "heavyRain": false,
+    "storm": false,
+    "strongWind": false,
+    "thunder": false,
+    "thunderForecast": false,
+    "dry": false
+  },
+  "warning_source": "jma-vpws50",
+  "warning_fetch_error": null,
+  "warning_debug": null,
+  "thunder_forecast_error": null,
+  "notes": []
+}
