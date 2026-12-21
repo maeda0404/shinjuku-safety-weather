@@ -3,7 +3,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
 
-  const CACHE_KEY = 'ome_safety_last_v6';
+  const CACHE_KEY = 'shinjuku_safety_last_v6';
   const REFRESH_MS = 5 * 60 * 1000;
   const ROTATION_MS = 20 * 1000;
   const SUNSET_BEFORE_MINUTES = 30;
