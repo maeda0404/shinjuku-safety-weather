@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 """
-京王新宿駅延伸現場向け
+新宿駅周辺向け
 安全・気象サイネージ用データ生成スクリプト
 
 取得・判定内容
@@ -61,7 +61,7 @@ ROOT = Path(__file__).resolve().parent
 CONFIG_FILE = ROOT / "config.json"
 OUTPUT_FILE = ROOT / "data" / "current.json"
 
-LOCATION_NAME = "京王新宿駅延伸現場"
+LOCATION_NAME = "新宿駅周辺"
 
 # 新宿区の気象庁警報・注意報区域
 TARGET_AREA_CODES = {
@@ -83,7 +83,7 @@ REQUEST_TIMEOUT_SECONDS = 45
 REQUEST_RETRY_COUNT = 3
 REQUEST_RETRY_WAIT_SECONDS = 5
 
-USER_AGENT = "keio-shinjuku-extension-safety-signage/5.1"
+USER_AGENT = "shinjuku-safety-signage/5.1"
 
 JST = ZoneInfo("Asia/Tokyo")
 
@@ -1214,7 +1214,7 @@ def main():
         "notes": [
             (
                 "新宿駅周辺の市街地にある"
-                "京王新宿駅延伸現場のため、"
+                "現場のため、"
                 "土砂災害判定は対象外"
             ),
             (
