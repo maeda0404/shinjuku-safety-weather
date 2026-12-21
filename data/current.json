@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T18:03:48.859835Z",
+  "generated_at": "2026-12-21T18:13:40.504852Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -37,9 +37,22 @@
     "dry": false
   },
   "warning_source": "jma-vpws50",
-  "warning_fetch_error": "RuntimeError: HTTP取得に3回失敗しました: https://www.data.jma.go.jp/developer/xml/feed/regular.xml / HTTPError: HTTP Error 404: Not Found",
-  "warning_debug": null,
-  "thunder_forecast_error": "RuntimeError: HTTP取得に3回失敗しました: https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json / HTTPError: HTTP Error 404: Not Found",
+  "warning_fetch_error": null,
+  "warning_debug": {
+    "type": "VPWS50",
+    "feed_timestamp": "20261221181100",
+    "report_datetime": "2026-12-22T03:10:00+09:00",
+    "active_names": [],
+    "active_keys": [],
+    "source_file": "20261221181100_0_VPWS50_010000.xml",
+    "target_area_codes": [
+      "1310400"
+    ],
+    "target_area_names": [
+      "新宿区"
+    ]
+  },
+  "thunder_forecast_error": null,
   "notes": [
     "新宿駅周辺の市街地にある現場のため、土砂災害判定は対象外",
     "内陸現場のため、波浪・高潮判定は対象外",
