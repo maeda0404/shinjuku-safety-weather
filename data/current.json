@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T07:03:17.762201Z",
+  "generated_at": "2026-12-24T07:13:19.088010Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -46,11 +46,11 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261224070123",
-    "report_datetime": "2026-12-24T16:00:00+09:00",
+    "feed_timestamp": "20261224071100",
+    "report_datetime": "2026-12-24T16:10:00+09:00",
     "active_names": [],
     "active_keys": [],
-    "source_file": "20261224070123_0_VPWS50_010000.xml",
+    "source_file": "20261224071100_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
