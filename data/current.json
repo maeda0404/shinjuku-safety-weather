@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T16:13:19.319215Z",
+  "generated_at": "2026-12-24T16:21:26.414741Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
     "longitude": 139.7006
   },
   "weather": {
-    "observed_at": "2026-12-25T01:00",
-    "temperature": 6.9,
+    "observed_at": "2026-12-25T01:15",
+    "temperature": 6.8,
     "precipitation": 0.0,
     "code": 1,
     "wind_speed": 0.95,
