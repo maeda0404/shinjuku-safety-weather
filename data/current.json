@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T07:03:20.882742Z",
+  "generated_at": "2026-12-29T07:13:20.789488Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -22,6 +22,12 @@
       "title": "低温・凍結に注意",
       "immediate": false,
       "source": "forecast"
+    },
+    {
+      "key": "sunset",
+      "title": "日没時刻に注意",
+      "immediate": true,
+      "source": "time"
     }
   ],
   "judgement": {
@@ -40,11 +46,11 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261229070131",
-    "report_datetime": "2026-12-29T16:00:00+09:00",
+    "feed_timestamp": "20261229071100",
+    "report_datetime": "2026-12-29T16:10:00+09:00",
     "active_names": [],
     "active_keys": [],
-    "source_file": "20261229070131_0_VPWS50_010000.xml",
+    "source_file": "20261229071100_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
