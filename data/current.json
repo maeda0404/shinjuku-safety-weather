@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T19:33:15.906180Z",
+  "generated_at": "2026-12-31T19:43:18.899487Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -24,6 +24,12 @@
       "source": "jma"
     },
     {
+      "key": "thunderForecast",
+      "title": "雷予報 発表中",
+      "immediate": false,
+      "source": "jma_forecast"
+    },
+    {
       "key": "lowTemperature",
       "title": "低温・凍結に注意",
       "immediate": false,
@@ -39,22 +45,22 @@
     "storm": false,
     "strongWind": true,
     "thunder": false,
-    "thunderForecast": false,
+    "thunderForecast": true,
     "dry": false
   },
   "warning_source": "jma-vpws50",
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261231193058",
-    "report_datetime": "2027-01-01T04:30:00+09:00",
+    "feed_timestamp": "20261231194100",
+    "report_datetime": "2027-01-01T04:40:00+09:00",
     "active_names": [
       "強風注意報"
     ],
     "active_keys": [
       "strongWind"
     ],
-    "source_file": "20261231193058_0_VPWS50_010000.xml",
+    "source_file": "20261231194100_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
