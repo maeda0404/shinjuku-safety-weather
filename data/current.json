@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T23:33:16.251812Z",
+  "generated_at": "2026-12-31T23:43:14.658116Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -52,8 +52,8 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261231233107",
-    "report_datetime": "2027-01-01T08:30:00+09:00",
+    "feed_timestamp": "20261231234100",
+    "report_datetime": "2027-01-01T08:40:00+09:00",
     "active_names": [
       "雷注意報",
       "強風注意報"
@@ -62,7 +62,7 @@
       "strongWind",
       "thunder"
     ],
-    "source_file": "20261231233107_0_VPWS50_010000.xml",
+    "source_file": "20261231234100_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
