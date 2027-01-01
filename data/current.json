@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:33:15.213265Z",
+  "generated_at": "2027-01-01T06:43:27.246929Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -8,12 +8,12 @@
   },
   "weather": {
     "observed_at": "2027-01-01T15:30",
-    "temperature": 7.5,
+    "temperature": 7.6,
     "precipitation": 0.0,
     "code": 0,
-    "wind_speed": 4.16,
+    "wind_speed": 4.28,
     "rain_probability": 49,
-    "min_temperature": 1.4,
+    "min_temperature": 1.5,
     "sunset": "2027-01-01T16:38"
   },
   "alerts": [
@@ -52,8 +52,8 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20270101063103",
-    "report_datetime": "2027-01-01T15:30:00+09:00",
+    "feed_timestamp": "20270101064102",
+    "report_datetime": "2027-01-01T15:40:00+09:00",
     "active_names": [
       "雷注意報",
       "強風注意報"
@@ -62,7 +62,7 @@
       "strongWind",
       "thunder"
     ],
-    "source_file": "20270101063103_0_VPWS50_010000.xml",
+    "source_file": "20270101064102_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
