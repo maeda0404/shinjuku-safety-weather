@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T12:33:16.132438Z",
+  "generated_at": "2027-01-01T12:43:17.360570Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -18,12 +18,6 @@
   },
   "alerts": [
     {
-      "key": "strongWind",
-      "title": "強風に注意",
-      "immediate": false,
-      "source": "jma"
-    },
-    {
       "key": "lowTemperature",
       "title": "低温・凍結に注意",
       "immediate": false,
@@ -37,7 +31,7 @@
   "official_warnings": {
     "heavyRain": false,
     "storm": false,
-    "strongWind": true,
+    "strongWind": false,
     "thunder": false,
     "thunderForecast": false,
     "dry": false
@@ -46,15 +40,11 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20270101123101",
-    "report_datetime": "2027-01-01T21:30:00+09:00",
-    "active_names": [
-      "強風注意報"
-    ],
-    "active_keys": [
-      "strongWind"
-    ],
-    "source_file": "20270101123101_0_VPWS50_010000.xml",
+    "feed_timestamp": "20270101124058",
+    "report_datetime": "2027-01-01T21:40:00+09:00",
+    "active_names": [],
+    "active_keys": [],
+    "source_file": "20270101124058_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
