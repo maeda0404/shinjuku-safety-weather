@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T20:33:15.993700Z",
+  "generated_at": "2027-01-02T20:43:14.980342Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
@@ -46,15 +46,15 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20270102203100",
-    "report_datetime": "2027-01-03T05:30:00+09:00",
+    "feed_timestamp": "20270102204058",
+    "report_datetime": "2027-01-03T05:40:00+09:00",
     "active_names": [
       "乾燥注意報"
     ],
     "active_keys": [
       "dry"
     ],
-    "source_file": "20270102203100_0_VPWS50_010000.xml",
+    "source_file": "20270102204058_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
