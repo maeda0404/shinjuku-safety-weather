@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T07:43:37.430459Z",
+  "generated_at": "2027-01-02T07:53:33.840086Z",
   "location": {
     "name": "新宿駅周辺",
     "latitude": 35.6896,
     "longitude": 139.7006
   },
   "weather": {
-    "observed_at": "2027-01-02T16:30",
-    "temperature": 7.7,
+    "observed_at": "2027-01-02T16:45",
+    "temperature": 7.4,
     "precipitation": 0.0,
     "code": 0,
     "wind_speed": 2.57,
@@ -28,12 +28,6 @@
       "title": "低温・凍結に注意",
       "immediate": false,
       "source": "forecast"
-    },
-    {
-      "key": "sunset",
-      "title": "日没時刻に注意",
-      "immediate": true,
-      "source": "time"
     }
   ],
   "judgement": {
@@ -52,15 +46,15 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20270102074102",
-    "report_datetime": "2027-01-02T16:40:00+09:00",
+    "feed_timestamp": "20270102075100",
+    "report_datetime": "2027-01-02T16:50:00+09:00",
     "active_names": [
       "乾燥注意報"
     ],
     "active_keys": [
       "dry"
     ],
-    "source_file": "20270102074102_0_VPWS50_010000.xml",
+    "source_file": "20270102075100_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1310400"
     ],
